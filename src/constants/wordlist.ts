@@ -1,6 +1,7 @@
 import { CONFIG } from './config'
 
 export const WORDS = [
+  'bdsm',
   'forest',
   'maito',
   'rocket',
