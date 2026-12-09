@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/merisiiwi/static/css/main.bf89738e.css",
-    "main.js": "/merisiiwi/static/js/main.f7ff7894.js",
+    "main.js": "/merisiiwi/static/js/main.ba8aed90.js",
     "static/js/787.9fd50364.chunk.js": "/merisiiwi/static/js/787.9fd50364.chunk.js",
     "static/media/BCSans-Bold.woff": "/merisiiwi/static/media/BCSans-Bold.252ecf87ea37c93b293c.woff",
     "static/media/BCSans-BoldItalic.woff": "/merisiiwi/static/media/BCSans-BoldItalic.73ed5137b2c4a42b754f.woff",
@@ -10,11 +10,11 @@
     "index.html": "/merisiiwi/index.html",
     "static/media/getFetch.cjs": "/merisiiwi/static/media/getFetch.c780682470504fffbd04.cjs",
     "main.bf89738e.css.map": "/merisiiwi/static/css/main.bf89738e.css.map",
-    "main.f7ff7894.js.map": "/merisiiwi/static/js/main.f7ff7894.js.map",
+    "main.ba8aed90.js.map": "/merisiiwi/static/js/main.ba8aed90.js.map",
     "787.9fd50364.chunk.js.map": "/merisiiwi/static/js/787.9fd50364.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.bf89738e.css",
-    "static/js/main.f7ff7894.js"
+    "static/js/main.ba8aed90.js"
   ]
 }
