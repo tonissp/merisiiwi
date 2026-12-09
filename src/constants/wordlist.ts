@@ -1,6 +1,6 @@
 import { CONFIG } from './config'
 
-export const WORDS = ['sinkki', 'kissa']
+export const WORDS = ['sinkki', 'bdsm']
 
 if (CONFIG.normalization) {
   WORDS.forEach((val, i) => (WORDS[i] = val.normalize(CONFIG.normalization)))

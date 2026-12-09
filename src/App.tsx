@@ -83,7 +83,7 @@ const App: React.FC<WithTranslation> = ({ t, i18n }) => {
 
   const onChar = (value: string) => {
     if (
-      currentGuess.length < CONFIG.wordLength &&
+      currentGuess.length < solution.length &&
       guesses.length < CONFIG.tries &&
       !isGameWon
     ) {
@@ -100,7 +100,7 @@ const App: React.FC<WithTranslation> = ({ t, i18n }) => {
     if (isGameWon || isGameLost) {
       return
     }
-    if (!(currentGuess.length === CONFIG.wordLength)) {
+    if (!(currentGuess.length === solution.length)) {
       setIsNotEnoughLetters(true)
       return setTimeout(() => {
         setIsNotEnoughLetters(false)
@@ -116,7 +116,7 @@ const App: React.FC<WithTranslation> = ({ t, i18n }) => {
     const winningWord = isWinningWord(currentGuess.join(''))
 
     if (
-      currentGuess.length === CONFIG.wordLength &&
+      currentGuess.length === solution.length &&
       guesses.length < CONFIG.tries &&
       !isGameWon
     ) {

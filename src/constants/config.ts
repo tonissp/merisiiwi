@@ -1,11 +1,11 @@
 export const CONFIG = {
   tries: 6, // This changes how many tries you get to finish the wordle
-  language: 'Iñupiaq', // This changes the display name for your language
+  language: 'Siiwi', // This changes the display name for your language
   wordLength: 5, // This sets how long each word is based on how many characters (as defined in orthography.ts) are in each word
-  author: 'Iḷisaqativut', // Put your name here so people know who made this Wordle!
-  authorWebsite: 'https://ilisaqativut.org/', // Put a link to your website or social media here
-  wordListSource: 'Iñupiatun Uqaluit Taniktun Sivuniŋit: North Slope Iñupiaq to English Dictionary & Northwest Arctic Iñupiatun Dictionary', // Describe the source material for your words here
-  wordListSourceLink: 'https://ilisaqativut.org/dictionaries', // Put a link to the source material for your words here
+  author: 'Tõnis :3', // Put your name here so people know who made this Wordle!
+  authorWebsite: '', // Put a link to your website or social media here
+  wordListSource: '', // Describe the source material for your words here
+  wordListSourceLink: '', // Put a link to the source material for your words here
   //
   // THESE NEXT SETTINGS ARE FOR ADVANCED USERS
   //
@@ -14,6 +14,6 @@ export const CONFIG = {
   normalization: 'NFC', // whether to apply Unicode normalization to words and orthography - options: 'NFC', 'NFD', 'NKFC', 'NKFD', false
   startDate: 'January 1, 2022 00:00:00', // what date and time to start your game from
   defaultLang: 'en', // the default interface language
-  availableLangs: ['en', 'es', 'sw', 'zh'], // the options available to the user for translation languages
+  availableLangs: ['en'], // the options available to the user for translation languages
   escapeSpecialCharacters: true, // whether to escape all characters in the orthography.
 }

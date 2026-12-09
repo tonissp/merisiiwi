@@ -1,8 +1,8 @@
 import { Cell } from './Cell'
-import { CONFIG } from '../../constants/config'
+import { solution } from '../../lib/words'
 
 export const EmptyRow = () => {
-  const emptyCells = Array.from(Array(CONFIG.wordLength))
+  const emptyCells = Array.from(Array(solution.length))
 
   return (
     <div className="flex justify-center mb-1">
