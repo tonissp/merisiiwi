@@ -1,6 +1,16 @@
 # Any-Language Wordle Clone
 
-## Changes in this fork
+## What is this?
+
+This is a fork of AnyLanguage-Wordle by @ilisaqativut, which was alreadyh a fork of a wordle clone by @hannahcode. Their README:s can be found below this section and further detail their contributions. Most of the credit for the code goes to them.
+
+This fork exists as a gift for the woman I love. She enjoys playing Wordle, and I decided to combine English and Finnish language dictionaries to create a single game which accepts words in both languages, and also has answers in both languages, along with some common vocabulary and inside joke words we share. The only reason this repo is public, is so that I could utilize GitHub pages, but if somebody wants a Wordle clone which specifically accepts these two languages (and has a few other differences) then this can be an easy place to start. Although I would feel awkward about people playing this game made with answers sometimes made specifically for a single person, feel free to fork the repo and change wordlist.ts (where the correct guesses are stored), if a Finnish/English fusion wordle with variable word lengths is of interest to you.
+
+The biggest change in this fork is the variable answer length and its implementation. The amount of letters which can be guessed at any given time is based on the amount of letters the correct guess of the day has. The UI of the application and the valid guesses change accordingly, and are not hardcoded as they were in the original Any-Language Wordle Clone. The way the keyboard layout is generated also differs from the original fork (keyboard.ts and Keyboard.tsx), and can now be modified in a more intuitive manner.
+
+## Below this are the two previous README:s
+
+## The original stuff from @ilisaqativut...
 
 I've adapted this code to allow for simply adapting it to another language. The wordlist and orthography (writing system) here are for the Gitksan language, but this repository is meant to be adapted to other languages. I've also added a script for publishing on GitHub Pages.
 
@@ -36,7 +46,7 @@ Thanks to Carolyn O'Meara (https://github.com/ckomeara) for providing the Spanis
 Thanks to Haowen Jiang (https://github.com/howard-haowen) for providing the 中文 translation.
 Thanks to Benson Muite (https://github.com/bkmgit) for providing the Kiswahili translation.
 
-## On to the original stuff from @hannahcode...
+## The original stuff from @hannahcode...
 
 - Go play the real Wordle [here](https://www.powerlanguage.co.uk/wordle/)
 - Read the story behind it [here](https://www.nytimes.com/2022/01/03/technology/wordle-word-game-creator.html)
