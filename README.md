@@ -1,12 +1,20 @@
-# Any-Language Wordle Clone
+# Wordle Lahja
 
-## What is this?
+## What is this clone of Wordle?
 
 This is a fork of AnyLanguage-Wordle by @ilisaqativut, which was alreadyh a fork of a wordle clone by @hannahcode. Their README:s can be found below this section and further detail their contributions. Most of the credit for the code goes to them.
 
+_Why does this fork exist_
+
 This fork exists as a gift for the woman I love. She enjoys playing Wordle, and I decided to combine English and Finnish language dictionaries to create a single game which accepts words in both languages, and also has answers in both languages, along with some common vocabulary and inside joke words we share. The only reason this repo is public, is so that I could utilize GitHub pages, but if somebody wants a Wordle clone which specifically accepts these two languages (and has a few other differences) then this can be an easy place to start. Although I would feel awkward about people playing this game made with answers sometimes made specifically for a single person, feel free to fork the repo and change wordlist.ts (where the correct guesses are stored), if a Finnish/English fusion wordle with variable word lengths is of interest to you.
 
+_Code changes_
+
 The biggest change in this fork is the variable answer length and its implementation. The amount of letters which can be guessed at any given time is based on the amount of letters the correct guess of the day has. The UI of the application and the valid guesses change accordingly, and are not hardcoded as they were in the original Any-Language Wordle Clone. The way the keyboard layout is generated also differs from the original fork (keyboard.ts and Keyboard.tsx), and can now be modified in a more intuitive manner.
+
+_Valid answers_
+
+Currently validGuesses.ts only contains words in length between 3 and 8 letters. This is done in order to keep the file at a reasonable size, since for my personal purposes, this is sufficient. The list of words was gathered from (https://kotus.fi/sanakirjat/kielitoimiston-sanakirja/nykysuomen-sana-aineistot/nykysuomen-sanalista/) and (https://gist.github.com/deostroll/7693b6f3d48b44a89ee5f57bf750bd32). It was then processed and cut down to the desired range of 3 to 8 letter words using an LLM (ChatGPT). The accuracy of the word processing was not checked in depth, but on a surface level no obvious issues were found.
 
 ## Below this are the two previous README:s
 
