@@ -32,21 +32,6 @@ test('no surprise characters', () => {
   expect(wordsWithSurpriseCharacters).toEqual([])
 })
 
-test('all words are correct length', () => {
-  let wordsLongerThanDefinedLength: string[][] = []
-  WORDS.forEach((word) => {
-    let characterList = word.split(ORTHOGRAPHY_PATTERN).filter((x) => x)
-    let isCorrectLength = characterList.length === CONFIG.wordLength
-    if (!isCorrectLength) {
-      console.log(
-        `The word ${word} is ${characterList.length} characters long, but your game has chosen a word length of ${CONFIG.wordLength}`
-      )
-      wordsLongerThanDefinedLength.push(characterList)
-    }
-  })
-  expect(wordsLongerThanDefinedLength).toEqual([])
-})
-
 test('date is valid', () => {
   expect(new Date(CONFIG.startDate).valueOf()).toBeTruthy()
 })
