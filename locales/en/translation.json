@@ -1,6 +1,6 @@
 {
   "about": "About this game",
-  "gameName": "Not Wordle - {{language}}",
+  "gameName": "WordleSiiwi",
   "enterKey": "Enter",
   "deleteKey": "Delete",
   "notEnoughLetters": "Not enough letters",
