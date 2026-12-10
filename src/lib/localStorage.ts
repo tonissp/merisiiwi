@@ -1,17 +1,42 @@
 const gameStateKey = 'gameState'
+const gameStatesKey = 'gameStates'
 
 type StoredGameState = {
   guesses: string[][]
   solution: string
 }
 
-export const saveGameStateToLocalStorage = (gameState: StoredGameState) => {
-  localStorage.setItem(gameStateKey, JSON.stringify(gameState))
+type StoredGameStates = { [dayIndex: string]: StoredGameState }
+
+export const loadAllGameStatesFromLocalStorage = (): StoredGameStates => {
+  const states = localStorage.getItem(gameStatesKey)
+  return states ? (JSON.parse(states) as StoredGameStates) : {}
 }
 
-export const loadGameStateFromLocalStorage = () => {
-  const state = localStorage.getItem(gameStateKey)
-  return state ? (JSON.parse(state) as StoredGameState) : null
+export const saveGameStateToLocalStorage = (
+  dayIndex: number,
+  gameState: StoredGameState
+) => {
+  const states = loadAllGameStatesFromLocalStorage()
+  if (gameState.guesses.length === 0 && !states[dayIndex]) {
+    return
+  }
+  states[dayIndex] = gameState
+  localStorage.setItem(gameStatesKey, JSON.stringify(states))
+}
+
+export const loadGameStateFromLocalStorage = (
+  dayIndex: number,
+  solution: string
+): StoredGameState | null => {
+  const stored = loadAllGameStatesFromLocalStorage()[dayIndex]
+  if (stored) {
+    return stored.solution === solution ? stored : null
+  }
+  // Fall back to the legacy single-game save from before per-day saves existed
+  const legacy = localStorage.getItem(gameStateKey)
+  const legacyState = legacy ? (JSON.parse(legacy) as StoredGameState) : null
+  return legacyState?.solution === solution ? legacyState : null
 }
 
 const gameStatKey = 'gameStats'

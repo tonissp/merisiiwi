@@ -10,20 +10,26 @@ import { CONFIG } from '../constants/config'
 
 export const addStatsForCompletedGame = (
   gameStats: GameStats,
-  count: number
+  count: number,
+  affectsStreak: boolean = true
 ) => {
   // Count is number of incorrect guesses before end.
+  // Games from previous days count towards totals but not streaks.
   const stats = { ...gameStats }
 
   stats.totalGames += 1
 
   if (count > CONFIG.tries - 1) {
     // A fail situation
-    stats.currentStreak = 0
+    if (affectsStreak) {
+      stats.currentStreak = 0
+    }
     stats.gamesFailed += 1
   } else {
     stats.winDistribution[count] += 1
-    stats.currentStreak += 1
+    if (affectsStreak) {
+      stats.currentStreak += 1
+    }
 
     if (stats.bestStreak < stats.currentStreak) {
       stats.bestStreak = stats.currentStreak

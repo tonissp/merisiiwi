@@ -1,6 +1,6 @@
 {
-  "about": "About this game",
-  "gameName": "WordleSiiwi",
+  "about": "<3<3<3",
+  "gameName": "Siiwi Wordle",
   "enterKey": "Enter",
   "deleteKey": "Delete",
   "notEnoughLetters": "Not enough letters",
@@ -21,6 +21,12 @@
   "bestStreak": "Best streak",
   "newWordCountdown": "New word in",
   "share": "Share",
+  "previousDays": "Previous days",
+  "playPreviousDays": "Play previous days",
+  "playingDay": "Playing {{date}}",
+  "backToToday": "Back to today",
+  "previousMonth": "Previous month",
+  "nextMonth": "Next month",
   "winMessages": ["Hyvää työtä <3", "Mjauuuuuu :3", "Miip Miip!"],
   "firstExampleWord": [
     {

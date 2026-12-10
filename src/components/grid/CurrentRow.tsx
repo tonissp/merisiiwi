@@ -1,13 +1,15 @@
 import { Cell } from './Cell'
-import { solution } from '../../lib/words'
 
 type Props = {
   guess: string[]
+  wordLength: number
 }
 
-export const CurrentRow = ({ guess }: Props) => {
+export const CurrentRow = ({ guess, wordLength }: Props) => {
   const splitGuess = guess
-  const emptyCells = Array.from(Array(solution.length - splitGuess.length))
+  const emptyCells = Array.from(
+    Array(Math.max(wordLength - splitGuess.length, 0))
+  )
 
   return (
     <div className="flex justify-center mb-1">
